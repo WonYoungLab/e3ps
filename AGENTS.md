@@ -4,7 +4,7 @@
 
 ## 수정 범위
 
-- 수정과 새 파일 작성은 `D:\ptc\Windchill_2027\workspace\src\com\e3ps`와 `D:\ptc\Windchill_2027\workspace\codebase` 아래에서만 한다.
+- 수정과 새 파일 작성은 `D:\ptc\Windchill_2027\e3ps\src\com\e3ps`와 `D:\ptc\Windchill_2027\e3ps\codebase` 아래에서만 한다.
 - 다음은 읽기만 하고 수정하지 않는다.
   - `src\com\ptc`, `src\com\infoengine`, `src\wt`, `src\config`
   - `D:\ptc\Windchill_2027\Windchill` 아래의 모든 폴더 (`codebase`, `eclipse_codebase`, `src`, `src_gen` 포함)
@@ -45,7 +45,7 @@
 
 ## Git과 화면 파일
 
-- Git 저장소는 `workspace` 폴더다. 커밋과 푸시는 사용자가 요청할 때만 한다.
-- `workspace\codebase`에는 직접 만든 JSP, JS, CSS, config 파일만 `codebase`와 같은 구조로 둔다.
+- Git 저장소는 `e3ps` 폴더다. 커밋과 푸시는 사용자가 요청할 때만 한다.
+- `e3ps\codebase`에는 직접 만든 JSP, JS, CSS, config 파일만 `codebase`와 같은 구조로 둔다.
 - VS Code에서 이 폴더의 파일을 저장하면 실제 `codebase`로 바로 복사된다.
 - 비밀번호와 접속 정보가 든 파일은 저장소에 넣지 않는다.
