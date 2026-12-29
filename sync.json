@@ -1,0 +1,12 @@
+{
+  "target": "../Windchill",
+  "maxDelete": 20,
+  "exclude": ["*.bak", "*.tmp", ".gitkeep"],
+  "folders": [
+    { "from": "codebase", "to": "codebase", "exclude": ["*.xconf", "wt.properties", "db.properties"] },
+    { "from": "db", "to": "db" },
+    { "from": "loadFiles", "to": "loadFiles" },
+    { "from": "wtCustom", "to": "wtCustom" },
+    { "from": "wtSafeArea", "to": "wtSafeArea" }
+  ]
+}
