@@ -1,0 +1,13 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "MethodServer-attach",
+            "type": "java",
+            "request": "attach",
+            "hostName": "localhost",
+            "port": 9000,
+            "projectName": "cust_Windchill_src"
+        }
+    ]
+}
